@@ -54,7 +54,9 @@ export const AIAvatar: React.FC<AIAvatarProps> = ({ persona, status, mouthEnergy
       )}
 
       {/* Animated Portrait SVG */}
-      <div className={`relative z-10 w-56 h-60 sm:w-72 sm:h-72 transition-transform duration-500 animate-breathe ${nodRotate}`}>
+      <div
+        className={`relative z-10 h-[82%] max-h-64 aspect-[24/25] transition-transform duration-500 animate-breathe ${nodRotate}`}
+      >
         <svg
           viewBox="0 0 240 250"
           className="w-full h-full drop-shadow-[0_18px_35px_rgba(0,0,0,0.45)]"
